@@ -6,7 +6,7 @@ Tecnologias
 - Python: Coleta de métricas e geração de relatórios PDF.
 - PostgreSQL: Banco de dados relacional para persistência.
 - Grafana(Podman): Dashboard de visualização em tempo real.
-- 
+  
 Metodo de execução
 1. Instale as dependências: `pip install -r requirements.txt`
 2. Configure o Postgresql e o grafana.
